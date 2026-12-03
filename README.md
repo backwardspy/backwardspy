@@ -8,6 +8,19 @@
 <table>
 <tbody>
 <tr>
+<td><span title='2026-12-02T20:05:55+00:00'>Dec 2nd 20:05</span></td>
+<td>
+
+🚢 pushed 1 commit to `main`
+
+</td>
+<td>
+
+[backwardspy/casper-cogs](https://github.com/backwardspy/casper-cogs)
+
+</td>
+</tr>
+<tr>
 <td><span title='2026-11-22T19:11:40+00:00'>Nov 22nd 19:11</span></td>
 <td>
 
@@ -59,6 +72,13 @@
 
 </td>
 </tr>
+</tbody>
+</table>
+
+<details>
+<summary>show more...</summary>
+<table>
+<tbody>
 <tr>
 <td><span title='2026-11-22T19:15:17+00:00'>Nov 22nd 19:15</span></td>
 <td>
@@ -72,13 +92,6 @@
 
 </td>
 </tr>
-</tbody>
-</table>
-
-<details>
-<summary>show more...</summary>
-<table>
-<tbody>
 <tr>
 <td><span title='2026-11-22T19:21:53+00:00'>Nov 22nd 19:21</span></td>
 <td>
@@ -245,19 +258,6 @@
 <td>
 
 [catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
-
-</td>
-</tr>
-<tr>
-<td><span title='2026-11-21T19:13:19+00:00'>Nov 21st 19:13</span></td>
-<td>
-
-🚢 pushed 1 commit to `windows`
-
-</td>
-<td>
-
-[cpressland/tpw-recomp](https://github.com/cpressland/tpw-recomp)
 
 </td>
 </tr>
