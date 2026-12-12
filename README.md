@@ -8,6 +8,19 @@
 <table>
 <tbody>
 <tr>
+<td><span title='2026-12-11T21:41:01+00:00'>Dec 11th 21:41</span></td>
+<td>
+
+📢 opened [#1: pepperjack icon reuse](https://github.com/sysCat64/CatppuccinModernForVisualStudio/issues/1)
+
+</td>
+<td>
+
+[sysCat64/CatppuccinModernForVisualStudio](https://github.com/sysCat64/CatppuccinModernForVisualStudio)
+
+</td>
+</tr>
+<tr>
 <td><span title='2026-12-02T20:02:56+00:00'>Dec 2nd 20:02</span></td>
 <td>
 
@@ -59,6 +72,13 @@
 
 </td>
 </tr>
+</tbody>
+</table>
+
+<details>
+<summary>show more...</summary>
+<table>
+<tbody>
 <tr>
 <td><span title='2026-11-21T19:07:30+00:00'>Nov 21st 19:07</span></td>
 <td>
@@ -72,13 +92,6 @@
 
 </td>
 </tr>
-</tbody>
-</table>
-
-<details>
-<summary>show more...</summary>
-<table>
-<tbody>
 <tr>
 <td><span title='2026-11-22T19:16:36+00:00'>Nov 22nd 19:16</span></td>
 <td>
