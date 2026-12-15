@@ -8,6 +8,45 @@
 <table>
 <tbody>
 <tr>
+<td><span title='2026-12-15T10:57:13+00:00'>Dec 15th 10:57</span></td>
+<td>
+
+💬 commented on [#99: feat: support Visual Studio 2026 and its Fluent UI](https://github.com/catppuccin/visual-studio/pull/99)
+
+</td>
+<td>
+
+[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
+
+</td>
+</tr>
+<tr>
+<td><span title='2026-12-15T10:21:14+00:00'>Dec 15th 10:21</span></td>
+<td>
+
+💬 commented on [#1: pepperjack icon reuse](https://github.com/sysCat64/CatppuccinModernForVisualStudio/issues/1)
+
+</td>
+<td>
+
+[sysCat64/CatppuccinModernForVisualStudio](https://github.com/sysCat64/CatppuccinModernForVisualStudio)
+
+</td>
+</tr>
+<tr>
+<td><span title='2026-12-15T10:21:14+00:00'>Dec 15th 10:21</span></td>
+<td>
+
+✅ closed [#1: pepperjack icon reuse](https://github.com/sysCat64/CatppuccinModernForVisualStudio/issues/1)
+
+</td>
+<td>
+
+[sysCat64/CatppuccinModernForVisualStudio](https://github.com/sysCat64/CatppuccinModernForVisualStudio)
+
+</td>
+</tr>
+<tr>
 <td><span title='2026-12-12T16:28:35+00:00'>Dec 12th 16:28</span></td>
 <td>
 
@@ -33,6 +72,13 @@
 
 </td>
 </tr>
+</tbody>
+</table>
+
+<details>
+<summary>show more...</summary>
+<table>
+<tbody>
 <tr>
 <td><span title='2026-12-02T20:02:56+00:00'>Dec 2nd 20:02</span></td>
 <td>
@@ -72,13 +118,6 @@
 
 </td>
 </tr>
-</tbody>
-</table>
-
-<details>
-<summary>show more...</summary>
-<table>
-<tbody>
 <tr>
 <td><span title='2026-11-22T17:37:46+00:00'>Nov 22nd 17:37</span></td>
 <td>
@@ -253,32 +292,6 @@
 <td>
 
 ✅ closed [#90: Support for Visual Studio 2026?](https://github.com/catppuccin/visual-studio/issues/90)
-
-</td>
-<td>
-
-[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
-
-</td>
-</tr>
-<tr>
-<td><span title='2026-11-22T17:32:28+00:00'>Nov 22nd 17:32</span></td>
-<td>
-
-✅ closed [#89: Theme not displaying correctly in Visual Studio 2026](https://github.com/catppuccin/visual-studio/issues/89)
-
-</td>
-<td>
-
-[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
-
-</td>
-</tr>
-<tr>
-<td><span title='2026-11-22T17:32:26+00:00'>Nov 22nd 17:32</span></td>
-<td>
-
-✅ closed [#95: Unable to update to 1.6.3 from 1.6.2 in Visual Studio 2026](https://github.com/catppuccin/visual-studio/issues/95)
 
 </td>
 <td>
