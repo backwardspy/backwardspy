@@ -287,19 +287,6 @@
 
 </td>
 </tr>
-<tr>
-<td><span title='2026-11-22T17:32:29+00:00'>Nov 22nd 17:32</span></td>
-<td>
-
-✅ closed [#90: Support for Visual Studio 2026?](https://github.com/catppuccin/visual-studio/issues/90)
-
-</td>
-<td>
-
-[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
-
-</td>
-</tr>
 </tbody>
 </table>
 </details>
