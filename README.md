@@ -131,19 +131,6 @@
 
 </td>
 </tr>
-<tr>
-<td><span title='2026-11-21T19:07:30+00:00'>Nov 21st 19:07</span></td>
-<td>
-
-🚢 pushed 1 commit to `windows`
-
-</td>
-<td>
-
-[cpressland/tpw-recomp](https://github.com/cpressland/tpw-recomp)
-
-</td>
-</tr>
 </tbody>
 </table>
 </details>
