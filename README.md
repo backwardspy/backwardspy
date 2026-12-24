@@ -8,6 +8,19 @@
 <table>
 <tbody>
 <tr>
+<td><span title='2026-12-23T14:43:45+00:00'>Dec 23rd 14:43</span></td>
+<td>
+
+🚢 pushed 1 commit to `dev`
+
+</td>
+<td>
+
+[backwardspy/rigidchips](https://github.com/backwardspy/rigidchips)
+
+</td>
+</tr>
+<tr>
 <td><span title='2026-12-15T10:57:13+00:00'>Dec 15th 10:57</span></td>
 <td>
 
@@ -59,6 +72,13 @@
 
 </td>
 </tr>
+</tbody>
+</table>
+
+<details>
+<summary>show more...</summary>
+<table>
+<tbody>
 <tr>
 <td><span title='2026-12-11T21:41:01+00:00'>Dec 11th 21:41</span></td>
 <td>
@@ -72,13 +92,6 @@
 
 </td>
 </tr>
-</tbody>
-</table>
-
-<details>
-<summary>show more...</summary>
-<table>
-<tbody>
 <tr>
 <td><span title='2026-12-02T20:02:56+00:00'>Dec 2nd 20:02</span></td>
 <td>
@@ -102,19 +115,6 @@
 <td>
 
 [backwardspy/casper-cogs](https://github.com/backwardspy/casper-cogs)
-
-</td>
-</tr>
-<tr>
-<td><span title='2026-11-22T19:11:40+00:00'>Nov 22nd 19:11</span></td>
-<td>
-
-🚢 pushed 1 commit to `main`
-
-</td>
-<td>
-
-[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
 
 </td>
 </tr>
