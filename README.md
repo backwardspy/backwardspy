@@ -118,19 +118,6 @@
 
 </td>
 </tr>
-<tr>
-<td><span title='2026-11-22T17:37:46+00:00'>Nov 22nd 17:37</span></td>
-<td>
-
-🚢 pushed 1 commit to `main`
-
-</td>
-<td>
-
-[catppuccin/visual-studio](https://github.com/catppuccin/visual-studio)
-
-</td>
-</tr>
 </tbody>
 </table>
 </details>
